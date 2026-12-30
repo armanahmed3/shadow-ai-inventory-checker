@@ -1,0 +1,44 @@
+{
+  "apps": [
+    {
+      "account_type": "company",
+      "approved": true,
+      "data_egress": true,
+      "last_used_days": 2,
+      "name": "Approved Meeting Notes AI",
+      "oauth_scopes": [
+        "calendar.read"
+      ],
+      "owner": "ops-lead",
+      "vendor_known": true
+    },
+    {
+      "account_type": "personal",
+      "approved": false,
+      "data_egress": true,
+      "last_used_days": 140,
+      "name": "QuickSummarise Free",
+      "oauth_scopes": [
+        "mail",
+        "drive"
+      ],
+      "owner": null,
+      "vendor_known": false
+    },
+    {
+      "account_type": "personal",
+      "approved": false,
+      "data_egress": true,
+      "last_used_days": 15,
+      "name": "ChatWithDocs Pro",
+      "oauth_scopes": [
+        "drive.all",
+        "admin"
+      ],
+      "owner": null,
+      "vendor_known": false
+    }
+  ],
+  "note": "Fictional fixture. A small company's connected AI apps: one approved, the rest shadow AI with broad access.",
+  "organisation": "fictional-logistics-co"
+}
